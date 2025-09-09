@@ -2,11 +2,11 @@ import React from 'react'
 
 const Navbar = () => {
   return (
-      <nav className="bg-stone-500 shadow-sm py-4 sticky top-0 z-50">
+      <nav className="bg-slate-600 shadow-sm py-4 sticky top-0 z-50">
         <div className="container mx-auto px-6">
           <div className="flex justify-between items-center">
             <h1 className="text-3xl font-bold text-zinc-100 text-shadow-md">
-              Terpecz Gergely
+              Gergely Terpecz
             </h1>
             <div className="space-x-6">
               <a

@@ -4,6 +4,7 @@ import Hero from "./components/Hero";
 import Skills from "./components/Skills";
 import About from "./components/About";
 import Footer from "./components/Footer";
+import Contact from "./components/Contact";
 
 function App() {
   return (
@@ -22,7 +23,9 @@ function App() {
         {/* Skills Section */}
         <Skills />
         {/* Projects Section */}
-       
+       <Projects />
+      {/* Contact Section */}
+       <Contact /> 
       </main>
       {/* Footer */}
       <Footer />
