@@ -7,7 +7,7 @@ import Footer from "./components/Footer";
 
 function App() {
   return (
-    <div className="min-h-screen bg-neutral-900">
+    <div className="min-h-screen bg-slate-50 dark:bg-neutral-900">
       {/* Navigation will go here */}
       <Navbar />
 
@@ -22,7 +22,7 @@ function App() {
         {/* Skills Section */}
         <Skills />
         {/* Projects Section */}
-        <Projects />
+       
       </main>
       {/* Footer */}
       <Footer />
