@@ -3,3 +3,15 @@
 section[id] {
   scroll-margin-top: 80px;
 }
+
+@utility certCardsMediaBase {
+  @apply bg-transparent text-white border border-slate-600 p-6 rounded-lg shadow-md hover:shadow-lg hover:scale-105 hover:bg-stone-800 transition-shadow w-80 text-center;
+}
+
+@utility certCardsMediaSM {
+  @apply sm:w-50 sm:gap-4;
+}
+
+@utility skillCardsMediaBase {
+  @apply bg-transparent text-white border border-slate-600 p-6 rounded-lg shadow-md hover:shadow-lg md:hover:scale-105 hover:bg-stone-800 transition-shadow w-80 text-center;
+}
